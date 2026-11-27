@@ -78,10 +78,11 @@ generate_codes(huffman_tree)
 ```
 
 ```
-print("Character | SAI PRAVEEN C")
+print("Character | Huffman Code")
 print("-------------------------")
 for char, code in huffman_codes.items():
     print(f"    {char}    |    {code}")
+
 ```
 
 ## Output:
@@ -89,7 +90,6 @@ for char, code in huffman_codes.items():
 ### Print the characters and its huffmancode:
 
 <img width="242" height="230" alt="image" src="https://github.com/user-attachments/assets/81330575-62b5-4868-9b57-d536d5a7c663" />
-
 
 ## Result:
 
